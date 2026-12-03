@@ -1,0 +1,8 @@
+path: /PRACA_MAGISTERSKA/DATASETS/MAGISTERKA-V2
+train: images/train
+val: images/val
+names:
+  0: no_glasses
+  1: no_gloves
+  2: no_helmet
+  3: no_vest

@@ -1,0 +1,49 @@
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Windows metadata (Zone.Identifier ADS)
+*:Zone.Identifier
+
+# Wagi modeli i eksporty (kilka GB checkpointow epoch*.pt)
+*.pt
+*.pth
+*.onnx
+*.torchscript
+*.engine
+yolov10m/runs/detect/*/weights/
+
+# Logi TensorBoard i duze pliki wideo z predykcji
+events.out.tfevents.*
+*.avi
+*.mp4
+*.webm
+
+# Duplikat notatnika (identyczny z ./yolov10m.ipynb)
+yolov10m/yolov10m.ipynb
+
+# Wczesniejsze / posrednie przebiegi treningu, walidacji i predykcji
+# Zachowano finalny model (dataset-v2-finetune-1), walidacje (val9, val7) oraz predykcje obrazow (predict11, predictions)
+yolov10m/runs/detect/dataset-v2-2/
+yolov10m/runs/detect/dataset-v2-aug/
+yolov10m/runs/detect/train/
+yolov10m/runs/detect/train2/
+yolov10m/runs/detect/val/
+yolov10m/runs/detect/val2/
+yolov10m/runs/detect/val3/
+yolov10m/runs/detect/val4/
+yolov10m/runs/detect/val5/
+yolov10m/runs/detect/val6/
+yolov10m/runs/detect/val8/
+yolov10m/runs/detect/predict/
+yolov10m/runs/detect/predict2/
+yolov10m/runs/detect/predict3/
+yolov10m/runs/detect/predict4/
+yolov10m/runs/detect/predict5/
+yolov10m/runs/detect/predict6/
+yolov10m/runs/detect/predict7/
+yolov10m/runs/detect/predict8/
+yolov10m/runs/detect/predict9/
+yolov10m/runs/detect/predict10/
